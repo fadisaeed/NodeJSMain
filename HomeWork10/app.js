@@ -1,3 +1,6 @@
+//פאדי סעיד
+//ראזי אבו אליונס
+
 const express = require('express');
 const fs = require('fs');
 const htmlFile2=fs.readFileSync(`C:/Users/fadis/OneDrive/Desktop/nodejs-homework/NodeJSMain/HomeWork10/index2.html`);
